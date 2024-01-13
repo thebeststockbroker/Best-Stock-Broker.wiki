@@ -53,8 +53,8 @@ Curious about the best Mutual Fund Apps in India? Imagine you're choosing your d
 * **Groww:** It's like having a magic garden for your money. Groww lets you invest without complex jargon. The interface is so simple; even your pet could use it (if they had money, of course)!
 * **Paytm Money:** Ever bought something online using Paytm? Now imagine using the same simplicity for investing! Paytm Money is like your digital wallet, but for making your money grow.
 * **SIP Planner by Angel Bee: S**IP Planner by Angel Bee is like having a wise bee helping you plan your investments. Simple and sweet, just like honey, this app guides you through the investment forest without any confusing paths.
-* **Kuvera: **Think of Kuvera as your financial buddy. No complicated features – just a straightforward approach to growing your wealth.
-* **ETMONEY: **ETMONEY is like having a financial superhero in your pocket. It's like having a sidekick reminding you to save and invest wisely.
+* **Kuvera:** Think of Kuvera as your financial buddy. No complicated features – just a straightforward approach to growing your wealth.
+* **ETMONEY:** ETMONEY is like having a financial superhero in your pocket. It's like having a sidekick reminding you to save and invest wisely.
 
 So, just like you'd pick the yummiest ice cream, choose a Mutual Fund App that suits your taste. These platforms make investing a piece of cake, ensuring you enjoy the journey to financial success!
 
